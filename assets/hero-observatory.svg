@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg">
+  <title>G B Abhilash, AI Systems and Full Stack Engineer, telemetry core linking AASE, ZeroL7, TelemaStream and InceptionV3</title>
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060911"/>
@@ -66,9 +67,10 @@
       <text x="0" y="40" font-size="40" class="name">G B ABHILASH</text>
       <text x="0" y="72" font-size="17" class="sub">AI Systems &amp; Full-Stack Engineer</text>
       <text x="0" y="98" font-size="14" class="sub">Bengaluru · PES University, MCA (2027) · Available Immediately</text>
+      <text x="0" y="120" font-size="12.5" fill="#4C6FA0" font-weight="500">I build the systems that catch failures before they reach a user, then fix themselves.</text>
 
       <!-- metric pills -->
-      <g transform="translate(0,130)">
+      <g transform="translate(0,142)">
         <g class="pill">
           <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
           <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
@@ -82,7 +84,7 @@
           <text x="40" y="36" font-size="11" class="nodeLabel">Go Telemetry Ingest</text>
         </g>
       </g>
-      <g transform="translate(0,184)">
+      <g transform="translate(0,196)">
         <g class="pill">
           <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
           <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
