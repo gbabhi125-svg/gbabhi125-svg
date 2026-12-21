@@ -48,9 +48,6 @@
         100% { transform: translateY(0px); }
       }
       .pill { animation: drift 4.5s ease-in-out infinite; }
-      .pill:nth-child(2) { animation-delay: .3s; }
-      .pill:nth-child(3) { animation-delay: .6s; }
-      .pill:nth-child(4) { animation-delay: .9s; }
     </style>
   </defs>
 
@@ -70,32 +67,43 @@
       <text x="0" y="120" font-size="12.5" fill="#4C6FA0" font-weight="500">I build the systems that catch failures before they reach a user, then fix themselves.</text>
 
       <!-- metric pills -->
+      <!-- each pill is a static outer position group wrapping an inner
+           group that carries the CSS drift animation, so the CSS
+           transform cannot wipe out the SVG positional offset -->
       <g transform="translate(0,142)">
-        <g class="pill">
-          <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
-          <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
-          <text x="40" y="20" font-size="12.5" class="pillText">70/70 Trace</text>
-          <text x="40" y="36" font-size="11" class="nodeLabel">Diagnosis Benchmark</text>
+        <g transform="translate(0,0)">
+          <g class="pill">
+            <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
+            <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
+            <text x="40" y="20" font-size="12.5" class="pillText">70/70 Trace</text>
+            <text x="40" y="36" font-size="11" class="nodeLabel">Diagnosis Benchmark</text>
+          </g>
         </g>
-        <g class="pill" transform="translate(246,0)">
-          <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
-          <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
-          <text x="40" y="20" font-size="12.5" class="pillText">72k / 8s</text>
-          <text x="40" y="36" font-size="11" class="nodeLabel">Go Telemetry Ingest</text>
+        <g transform="translate(246,0)">
+          <g class="pill" style="animation-delay:.3s">
+            <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
+            <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
+            <text x="40" y="20" font-size="12.5" class="pillText">72k / 8s</text>
+            <text x="40" y="36" font-size="11" class="nodeLabel">Go Telemetry Ingest</text>
+          </g>
         </g>
       </g>
       <g transform="translate(0,196)">
-        <g class="pill">
-          <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
-          <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
-          <text x="40" y="20" font-size="12.5" class="pillText">&lt; 3ms P99</text>
-          <text x="40" y="36" font-size="11" class="nodeLabel">Go L7 WAF Inspection</text>
+        <g transform="translate(0,0)">
+          <g class="pill" style="animation-delay:.6s">
+            <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
+            <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
+            <text x="40" y="20" font-size="12.5" class="pillText">&lt; 3ms P99</text>
+            <text x="40" y="36" font-size="11" class="nodeLabel">Go L7 WAF Inspection</text>
+          </g>
         </g>
-        <g class="pill" transform="translate(246,0)">
-          <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
-          <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
-          <text x="40" y="20" font-size="12.5" class="pillText">PubMed / Elsevier</text>
-          <text x="40" y="36" font-size="11" class="nodeLabel">Published Researcher</text>
+        <g transform="translate(246,0)">
+          <g class="pill" style="animation-delay:.9s">
+            <rect x="0" y="0" width="230" height="46" rx="12" fill="url(#pillGrad)" stroke="#223049" filter="url(#glow)"/>
+            <circle cx="24" cy="23" r="4" fill="#38E1FF"/>
+            <text x="40" y="20" font-size="12.5" class="pillText">PubMed / Elsevier</text>
+            <text x="40" y="36" font-size="11" class="nodeLabel">Published Researcher</text>
+          </g>
         </g>
       </g>
     </g>
