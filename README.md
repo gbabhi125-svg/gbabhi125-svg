@@ -87,6 +87,23 @@ A groundwater and borewell-suitability scanner for farmers, powered by **NASA PO
 
 ---
 
+## How AASE Thinks
+
+```mermaid
+flowchart LR
+    A[Agent Run Fails] --> B[Trace Captured]
+    B --> C[Failure Classified]
+    C --> D[Root Cause Diagnosed]
+    D --> E[Prompt / Policy Patched]
+    E --> F[Patch Validated on Held-Out Traces]
+    F -->|Regression| D
+    F -->|Pass| G[Agent Resumes, Repaired]
+```
+
+Validated against **184 real failure traces** from the independent **Who&When benchmark (ICML 2025)**.
+
+---
+
 ## Tech I work with
 
 <div align="center">
