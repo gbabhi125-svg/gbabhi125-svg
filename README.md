@@ -7,13 +7,17 @@
 <a href="mailto:gbabhi125@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://doi.org/10.1016/j.mex.2025.103333"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.mex.2025.103333-7C5CFF?style=for-the-badge"/></a>
 
+<br/>
+
+![70/70](https://img.shields.io/badge/AASE-70%2F70_Trace_Diagnosis-38E1FF?style=flat-square&labelColor=0A0F1C)
+![72k](https://img.shields.io/badge/TelemaStream-72k_events_%2F_8s-2EFFB0?style=flat-square&labelColor=0A0F1C)
+![3ms](https://img.shields.io/badge/ZeroL7-%3C3ms_WAF_Inspection-FFB23E?style=flat-square&labelColor=0A0F1C)
+![R2](https://img.shields.io/badge/AgroSentinel-0.9743_R²_Yield_Model-7CFF8C?style=flat-square&labelColor=0A0F1C)
+![Published](https://img.shields.io/badge/MethodsX-Peer_Reviewed_Paper-7C5CFF?style=flat-square&labelColor=0A0F1C)
+
 </div>
 
 <br/>
-
-## Why six, not sixty
-
-Plenty of profiles are a wall of repos. Mine is not, on purpose. Every system below is something I designed end to end, measured honestly (including where it falls short), and can defend in detail if you ask. I would rather you look through four of these for ten minutes than scroll past forty for ten seconds.
 
 ---
 
