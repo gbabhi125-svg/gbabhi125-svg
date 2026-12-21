@@ -4,6 +4,7 @@
 
 <a href="https://linkedin.com/in/gb-abhilash-0a8477299"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:gbabhi125@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://gbabhi125-svg.github.io/abhilashgb-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-2EA3F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="https://github.com/gbabhi125-svg"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2EA3F7&center=true&vCenter=true&width=700&lines=Final-Year+MCA+Student+%40+PES+University;I+build+systems+that+diagnose%2C+defend%2C+and+repair+themselves;AI+Agents+%7C+Distributed+Systems+%7C+Security;Published+Researcher+%E2%80%94+MethodsX%2C+Elsevier+(PubMed-indexed)" alt="Typing SVG" />
@@ -20,60 +21,82 @@ I co-authored a peer-reviewed, **PubMed-indexed** paper, *"Parkinson's Disease D
 
 ---
 
+## Why six, not sixty
+
+Plenty of profiles are a wall of repos. Mine is not, on purpose. Every project below is something I designed end to end, kept working, and can defend in detail if you ask. I would rather you look through four or five of these for ten minutes than scroll past forty for ten seconds.
+
 ## Featured Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 [AASE — Agent Autopsy & Self Evolution Engine](https://github.com/gbabhi125-svg/aase)
-A system that diagnoses *why* an LLM agent failed and auto-repairs it. Validated against **184 real failure traces** from the independent **Who&When benchmark (ICML 2025)** — not a toy dataset, an external academic benchmark.
+### 🩺 AASE — Agent Autopsy & Self Evolution Engine
+A system that diagnoses *why* an LLM agent failed and auto-repairs it. Validated against **184 real failure traces** from the independent **Who&When benchmark (ICML 2025)**, not a toy dataset, an external academic benchmark.
 
-**Stack:** Python · LLM tracing · Failure taxonomy · Automated patching
+![Repo](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/gbabhi125-svg/aase?style=flat-square&color=2EA3F7)
+
+**[→ View Code](https://github.com/gbabhi125-svg/aase)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [X-UBA — Insider Threat / UEBA Detection](https://github.com/gbabhi125-svg/x-uba)
+### 🛡️ X-UBA — Insider Threat / UEBA Detection
 My MCA major project (100 credits). A User & Entity Behavior Analytics engine that flags identity-risk and insider-threat patterns before they become incidents.
 
-**Stack:** Python · Behavioral modeling · Anomaly detection
+![Repo](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/gbabhi125-svg/x-uba?style=flat-square&color=2EA3F7)
+
+**[→ View Code](https://github.com/gbabhi125-svg/x-uba)** · **[→ Live Demo](https://vigilance-ai-theta.vercel.app)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧱 [ZeroL7 — Layer 7 Reverse Proxy & WAF](https://github.com/gbabhi125-svg/ZeroL7)
+### 🧱 ZeroL7 — Layer 7 Reverse Proxy & WAF
 A reverse proxy and web application firewall, written from scratch in **Go**. Built for throughput and for actually stopping things, not just logging them.
 
-**Stack:** Go · L7 routing · WAF rule engine
+![Repo](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/gbabhi125-svg/ZeroL7?style=flat-square&color=2EA3F7)
+
+**[→ View Code](https://github.com/gbabhi125-svg/ZeroL7)**
 
 </td>
 <td width="50%" valign="top">
 
-### 📡 [TelemaStream — IoT Telemetry Pipeline](https://github.com/gbabhi125-svg/Project-TelemaStream)
+### 📡 TelemaStream — IoT Telemetry Pipeline
 A high-throughput telemetry pipeline for IoT fleets: **Go + Kafka/Redpanda + TimescaleDB + MinIO**, built to ingest and query at scale, not just collect.
 
-**Stack:** Go · Kafka/Redpanda · TimescaleDB · MinIO
+![Repo](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/gbabhi125-svg/Project-TelemaStream?style=flat-square&color=2EA3F7)
+
+**[→ View Code](https://github.com/gbabhi125-svg/Project-TelemaStream)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌱 [AgroSentinel India](https://github.com/gbabhi125-svg/agro-sentinel-india)
+### 🌱 AgroSentinel India
 A full production AI crop-advisory platform for Indian farmers: a **12-endpoint Flask API**, **4 trained ML models**, PostgreSQL, and a complete React frontend. Built against SDG 2 and SDG 15.
 
-**Stack:** Python · Flask · PostgreSQL · React · ML
+![Repo](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/gbabhi125-svg/agro-sentinel-india?style=flat-square&color=2EA3F7)
+
+**[→ View Code](https://github.com/gbabhi125-svg/agro-sentinel-india)** · **[→ Live Demo](https://agro-sentinel-india.vercel.app)**
 
 </td>
 <td width="50%" valign="top">
 
-### 💧 [AgriVein](https://github.com/gbabhi125-svg/AgriVein)
+### 💧 AgriVein
 A groundwater and borewell-suitability scanner for farmers, powered by **NASA POWER** and **Open-Meteo** satellite and climate data.
 
-**Stack:** Next.js · Geospatial data · Climate APIs
+![Repo](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/gbabhi125-svg/AgriVein?style=flat-square&color=2EA3F7)
+
+**[→ View Code](https://github.com/gbabhi125-svg/AgriVein)** · **[→ Live Demo](https://agrivein.vercel.app)**
 
 </td>
 </tr>
@@ -124,6 +147,10 @@ Validated against **184 real failure traces** from the independent **Who&When be
 ---
 
 ## GitHub Stats
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=gbabhi125-svg&theme=tokyonight&no-frame=true&row=1&column=6" />
+</div>
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=gbabhi125-svg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
