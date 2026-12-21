@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="100%" stop-color="#0C111C"/>
+    </linearGradient>
+    <linearGradient id="cardFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1420"/>
+      <stop offset="100%" stop-color="#121A2A"/>
+    </linearGradient>
+    <linearGradient id="barA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38E1FF"/><stop offset="100%" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <linearGradient id="barB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2EFFB0"/><stop offset="100%" stop-color="#2E8BFF"/>
+    </linearGradient>
+    <linearGradient id="barC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB23E"/><stop offset="100%" stop-color="#FF6B6B"/>
+    </linearGradient>
+    <linearGradient id="barD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7CFF8C"/><stop offset="100%" stop-color="#2EDB8A"/>
+    </linearGradient>
+    <pattern id="grid3" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0 L0 0 0 22" fill="none" stroke="#141C2A" stroke-width="1"/>
+    </pattern>
+    <filter id="glow3" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cc3"><rect x="4" y="4" width="1192" height="512" rx="20"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { fill: #EAF2FF; font-weight: 700; }
+      .metric { fill: #CFE8FF; font-weight: 700; }
+      .label { fill: #7E93B8; font-weight: 500; }
+      @keyframes pulse { 0% { opacity: .55; } 50% { opacity: 1; } 100% { opacity: .55; } }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cc3)">
+    <rect width="1200" height="520" fill="url(#bg3)"/>
+    <rect width="1200" height="520" fill="url(#grid3)"/>
+    <rect x="4" y="4" width="1192" height="512" rx="20" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- 2x2 bento grid: each card 560x220 with 24px gaps, starting (40,40) -->
+
+    <!-- CARD 1: AASE -->
+    <g transform="translate(40,40)">
+      <rect width="560" height="220" rx="18" fill="url(#cardFill)" stroke="#223049"/>
+      <g class="mono" transform="translate(28,34)">
+        <circle cx="6" cy="-5" r="5" fill="#38E1FF" class="dot" filter="url(#glow3)"/>
+        <text x="20" y="0" font-size="17" class="title">AASE — Agent Autopsy &amp; Self-Evolution</text>
+        <text x="0" y="24" font-size="11.5" class="label">LLM agent failure diagnosis + automated repair</text>
+      </g>
+      <g class="mono" transform="translate(28,86)">
+        <text x="0" y="0" font-size="26" class="metric">70 / 70</text>
+        <text x="0" y="18" font-size="10.5" class="label">controlled diagnosis benchmark</text>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="url(#barA)"/>
+      </g>
+      <g class="mono" transform="translate(300,86)">
+        <text x="0" y="0" font-size="26" class="metric">184</text>
+        <text x="0" y="18" font-size="10.5" class="label">real traces, Who&amp;When (ICML 2025)</text>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="146" height="8" rx="4" fill="url(#barA)"/>
+      </g>
+      <g class="mono" transform="translate(28,166)">
+        <text x="0" y="0" font-size="20" class="metric">33% → 100%</text>
+        <text x="0" y="18" font-size="10.5" class="label">unseen-task recovery after one repair, zero regressions</text>
+      </g>
+      <g class="mono" transform="translate(28,198)">
+        <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/aase</text>
+      </g>
+    </g>
+
+    <!-- CARD 2: TelemaStream -->
+    <g transform="translate(624,40)">
+      <rect width="536" height="220" rx="18" fill="url(#cardFill)" stroke="#223049"/>
+      <g class="mono" transform="translate(28,34)">
+        <circle cx="6" cy="-5" r="5" fill="#2EFFB0" class="dot" filter="url(#glow3)"/>
+        <text x="20" y="0" font-size="17" class="title">TelemaStream — Telemetry Pipeline</text>
+        <text x="0" y="24" font-size="11.5" class="label">Go + Redpanda + TimescaleDB + MinIO + Next.js</text>
+      </g>
+      <g class="mono" transform="translate(28,86)">
+        <text x="0" y="0" font-size="26" class="metric">72,000 / 8s</text>
+        <text x="0" y="18" font-size="10.5" class="label">sensor readings under spike load</text>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="200" height="8" rx="4" fill="url(#barB)"/>
+      </g>
+      <g class="mono" transform="translate(290,86)">
+        <text x="0" y="0" font-size="26" class="metric">~48k / ~24k</text>
+        <text x="0" y="18" font-size="10.5" class="label">accepted vs. shed, memory stayed flat</text>
+        <rect x="0" y="30" width="200" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="134" height="8" rx="4" fill="url(#barB)"/>
+      </g>
+      <g class="mono" transform="translate(28,166)">
+        <text x="0" y="0" font-size="13.5" class="metric">Lambda architecture: hot + cold storage split</text>
+        <text x="0" y="18" font-size="10.5" class="label">live dashboard deployed on Vercel</text>
+      </g>
+      <g class="mono" transform="translate(28,198)">
+        <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/Project-TelemaStream</text>
+      </g>
+    </g>
+
+    <!-- CARD 3: ZeroL7 -->
+    <g transform="translate(40,264)">
+      <rect width="560" height="216" rx="18" fill="url(#cardFill)" stroke="#223049"/>
+      <g class="mono" transform="translate(28,34)">
+        <circle cx="6" cy="-5" r="5" fill="#FFB23E" class="dot" filter="url(#glow3)"/>
+        <text x="20" y="0" font-size="17" class="title">ZeroL7 — L7 Reverse Proxy &amp; WAF</text>
+        <text x="0" y="24" font-size="11.5" class="label">custom Go HTTP/1.1 parser, no net/http on the hot path</text>
+      </g>
+      <g class="mono" transform="translate(28,86)">
+        <text x="0" y="0" font-size="26" class="metric">&lt; 3.0 ms</text>
+        <text x="0" y="18" font-size="10.5" class="label">P99 WAF inspection latency, tested</text>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="210" height="8" rx="4" fill="url(#barC)"/>
+      </g>
+      <g class="mono" transform="translate(300,86)">
+        <text x="0" y="0" font-size="20" class="metric">regex + structural</text>
+        <text x="0" y="18" font-size="10.5" class="label">dual-pass WAF, RE2-safe (no ReDoS)</text>
+      </g>
+      <g class="mono" transform="translate(28,166)">
+        <text x="0" y="0" font-size="13.5" class="metric">CI/CD asserts live SQLi/XSS block before k6 load gate</text>
+      </g>
+      <g class="mono" transform="translate(28,198)">
+        <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/ZeroL7</text>
+      </g>
+    </g>
+
+    <!-- CARD 4: AgroSentinel + AgriVein -->
+    <g transform="translate(624,264)">
+      <rect width="536" height="216" rx="18" fill="url(#cardFill)" stroke="#223049"/>
+      <g class="mono" transform="translate(28,34)">
+        <circle cx="6" cy="-5" r="5" fill="#7CFF8C" class="dot" filter="url(#glow3)"/>
+        <text x="20" y="0" font-size="17" class="title">AgroSentinel India + AgriVein</text>
+        <text x="0" y="24" font-size="11.5" class="label">ML crop-risk platform + NASA-data groundwater scanner</text>
+      </g>
+      <g class="mono" transform="translate(28,86)">
+        <text x="0" y="0" font-size="26" class="metric">0.9743 R²</text>
+        <text x="0" y="18" font-size="10.5" class="label">yield prediction, 236,449 records</text>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="224" height="8" rx="4" fill="url(#barD)"/>
+      </g>
+      <g class="mono" transform="translate(290,86)">
+        <text x="0" y="0" font-size="26" class="metric">99.84%</text>
+        <text x="0" y="18" font-size="10.5" class="label">drought-risk classification accuracy</text>
+        <rect x="0" y="30" width="200" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="199" height="8" rx="4" fill="url(#barD)"/>
+      </g>
+      <g class="mono" transform="translate(28,166)">
+        <text x="0" y="0" font-size="13.5" class="metric">6 Indian languages · live on Vercel · NASA POWER + Open-Meteo</text>
+      </g>
+      <g class="mono" transform="translate(28,198)">
+        <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/agro-sentinel-india · /AgriVein</text>
+      </g>
+    </g>
+  </g>
+</svg>
