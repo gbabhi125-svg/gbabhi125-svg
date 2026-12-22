@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg">
-  <title>AASE, TelemaStream, ZeroL7, and AgroSentinel India with AgriVein, verified project results</title>
+<svg width="1200" height="744" viewBox="0 0 1200 744" xmlns="http://www.w3.org/2000/svg">
+  <title>AASE, TelemaStream, ZeroL7, and AgroSentinel India with AgriVein, TaskForge and Hotel Receptionist Voice Agent, verified project results</title>
   <defs>
     <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070A12"/>
@@ -29,7 +29,7 @@
       <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="cc3"><rect x="4" y="4" width="1192" height="512" rx="20"/></clipPath>
+    <clipPath id="cc3"><rect x="4" y="4" width="1192" height="736" rx="20"/></clipPath>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .title { fill: #EAF2FF; font-weight: 700; }
@@ -41,9 +41,9 @@
   </defs>
 
   <g clip-path="url(#cc3)">
-    <rect width="1200" height="520" fill="url(#bg3)"/>
-    <rect width="1200" height="520" fill="url(#grid3)"/>
-    <rect x="4" y="4" width="1192" height="512" rx="20" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+    <rect width="1200" height="744" fill="url(#bg3)"/>
+    <rect width="1200" height="744" fill="url(#grid3)"/>
+    <rect x="4" y="4" width="1192" height="736" rx="20" fill="none" stroke="#1E293B" stroke-width="1.5"/>
 
     <!-- 2x2 bento grid: each card 560x220 with 24px gaps, starting (40,40) -->
 
@@ -156,6 +156,60 @@
       </g>
       <g class="mono" transform="translate(28,198)">
         <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/agro-sentinel-india · /AgriVein</text>
+      </g>
+    </g>
+
+    <!-- CARD 5: TaskForge -->
+    <g transform="translate(40,488)">
+      <rect width="560" height="216" rx="18" fill="url(#cardFill)" stroke="#223049"/>
+      <g class="mono" transform="translate(28,34)">
+        <circle cx="6" cy="-5" r="5" fill="#4FE9FF" class="dot" filter="url(#glow3)"/>
+        <text x="20" y="0" font-size="17" class="title">TaskForge — RLVR Task Curation</text>
+        <text x="0" y="24" font-size="11.5" class="label">keeps only coding tasks the target model fails</text>
+      </g>
+      <g class="mono" transform="translate(28,86)">
+        <text x="0" y="0" font-size="26" class="metric">15 / 18</text>
+        <text x="0" y="18" font-size="10.5" class="label">seed tasks curated and kept</text>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="192" height="8" rx="4" fill="url(#barA)"/>
+      </g>
+      <g class="mono" transform="translate(290,86)">
+        <text x="0" y="0" font-size="26" class="metric">28 tests</text>
+        <text x="0" y="18" font-size="10.5" class="label">sandbox, dedupe, browser parity</text>
+      </g>
+      <g class="mono" transform="translate(28,166)">
+        <text x="0" y="0" font-size="13.5" class="metric">Subprocess sandbox with CPU, memory and process caps</text>
+        <text x="0" y="16" font-size="10.5" class="label">live demo runs in the browser through WebAssembly</text>
+      </g>
+      <g class="mono" transform="translate(28,200)">
+        <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/task-forge</text>
+      </g>
+    </g>
+
+    <!-- CARD 6: Hotel Receptionist -->
+    <g transform="translate(624,488)">
+      <rect width="536" height="216" rx="18" fill="url(#cardFill)" stroke="#223049"/>
+      <g class="mono" transform="translate(28,34)">
+        <circle cx="6" cy="-5" r="5" fill="#2E8BFF" class="dot" filter="url(#glow3)"/>
+        <text x="20" y="0" font-size="17" class="title">Hotel Receptionist Voice Agent</text>
+        <text x="0" y="24" font-size="11.5" class="label">voice front desk for Indian hotels and resorts</text>
+      </g>
+      <g class="mono" transform="translate(28,86)">
+        <text x="0" y="0" font-size="26" class="metric">8 of 10</text>
+        <text x="0" y="18" font-size="10.5" class="label">menu languages with a neural voice</text>
+        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
+        <rect x="0" y="30" width="184" height="8" rx="4" fill="url(#barB)"/>
+      </g>
+      <g class="mono" transform="translate(290,86)">
+        <text x="0" y="0" font-size="26" class="metric">Streaming</text>
+        <text x="0" y="18" font-size="10.5" class="label">Deepgram Flux TTS, Edge function</text>
+      </g>
+      <g class="mono" transform="translate(28,166)">
+        <text x="0" y="0" font-size="13.5" class="metric">Booking and complaint flows, spoken replies</text>
+        <text x="0" y="16" font-size="10.5" class="label">API key stays on the server</text>
+      </g>
+      <g class="mono" transform="translate(28,200)">
+        <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/hotel-receptionist-voice-agent</text>
       </g>
     </g>
   </g>

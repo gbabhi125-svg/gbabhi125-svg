@@ -2,7 +2,7 @@
 
 <img src="assets/hero-observatory.svg" alt="G B Abhilash — AI Systems & Full-Stack Engineer" width="100%"/>
 
-<a href="https://gbabhi125-svg.github.io/abhilashgb-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-2EA3F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://gbabhilash-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2EA3F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="https://linkedin.com/in/gb-abhilash-0a8477299"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:gbabhi125@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://doi.org/10.1016/j.mex.2025.103333"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.mex.2025.103333-7C5CFF?style=for-the-badge"/></a>
@@ -13,6 +13,7 @@
 ![72k](https://img.shields.io/badge/TelemaStream-72k_events_%2F_8s-2EFFB0?style=flat-square&labelColor=0A0F1C)
 ![3ms](https://img.shields.io/badge/ZeroL7-%3C3ms_WAF_Inspection-FFB23E?style=flat-square&labelColor=0A0F1C)
 ![R2](https://img.shields.io/badge/AgroSentinel-0.9743_R²_Yield_Model-7CFF8C?style=flat-square&labelColor=0A0F1C)
+![28 tests](https://img.shields.io/badge/TaskForge-28_Tests_Passing-4FE9FF?style=flat-square&labelColor=0A0F1C)
 ![Published](https://img.shields.io/badge/MethodsX-Peer_Reviewed_Paper-7C5CFF?style=flat-square&labelColor=0A0F1C)
 
 </div>
@@ -32,7 +33,7 @@
 ## Featured Work
 
 <div align="center">
-<img src="assets/bento-projects.svg" alt="AASE, TelemaStream, ZeroL7, AgroSentinel India and AgriVein — verified results" width="100%"/>
+<img src="assets/bento-projects.svg" alt="AASE, TelemaStream, ZeroL7, AgroSentinel India, AgriVein, TaskForge and Hotel Receptionist Voice Agent — verified results" width="100%"/>
 </div>
 
 | Project | Code | Live |
@@ -44,6 +45,7 @@
 | **AgriVein** — NASA-data groundwater & borewell scanner | [→ Repo](https://github.com/gbabhi125-svg/AgriVein) | [→ Live](https://agrivein.vercel.app) |
 | **X-UBA** — Insider-threat / UEBA detection (MCA major project) | [→ Repo](https://github.com/gbabhi125-svg/x-uba) | [→ Demo](https://vigilance-ai-theta.vercel.app) |
 | **TaskForge** — Automated RLVR task-curation pipeline | [→ Repo](https://github.com/gbabhi125-svg/task-forge) | [→ Live](https://task-forge-gbabhi125-svgs-projects.vercel.app) |
+| **Hotel Receptionist Voice Agent** — Voice front desk with streaming neural TTS | [→ Repo](https://github.com/gbabhi125-svg/hotel-receptionist-voice-agent) | [→ Live](https://hotel-receptionist-voice-agent.vercel.app) |
 
 Every number on the card above is pulled straight from that project's own README and its own methodology section, not asserted here for the first time. Where a result has a caveat (a controlled benchmark versus a real-world one, a single environment's network limits), the repo says so. That honesty is part of the standard, not a weakness in it.
 
