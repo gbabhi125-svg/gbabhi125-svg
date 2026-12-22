@@ -43,6 +43,7 @@
 | **AgroSentinel India** — ML crop-risk platform for Indian farmers | [→ Repo](https://github.com/gbabhi125-svg/agro-sentinel-india) | [→ Live](https://agro-sentinel-india.vercel.app) |
 | **AgriVein** — NASA-data groundwater & borewell scanner | [→ Repo](https://github.com/gbabhi125-svg/AgriVein) | [→ Live](https://agrivein.vercel.app) |
 | **X-UBA** — Insider-threat / UEBA detection (MCA major project) | [→ Repo](https://github.com/gbabhi125-svg/x-uba) | [→ Demo](https://vigilance-ai-theta.vercel.app) |
+| **TaskForge** — Automated RLVR task-curation pipeline | [→ Repo](https://github.com/gbabhi125-svg/task-forge) | [→ Live](https://task-forge.vercel.app) |
 
 Every number on the card above is pulled straight from that project's own README and its own methodology section, not asserted here for the first time. Where a result has a caveat (a controlled benchmark versus a real-world one, a single environment's network limits), the repo says so. That honesty is part of the standard, not a weakness in it.
 
