@@ -192,21 +192,21 @@
       <g class="mono" transform="translate(28,34)">
         <circle cx="6" cy="-5" r="5" fill="#2E8BFF" class="dot" filter="url(#glow3)"/>
         <text x="20" y="0" font-size="17" class="title">Hotel Receptionist Voice Agent</text>
-        <text x="0" y="24" font-size="11.5" class="label">voice front desk for Indian hotels and resorts</text>
+        <text x="0" y="24" font-size="11.5" class="label">hands-free calls to a hotel front desk, Indian voice</text>
       </g>
       <g class="mono" transform="translate(28,86)">
-        <text x="0" y="0" font-size="26" class="metric">8 of 10</text>
-        <text x="0" y="18" font-size="10.5" class="label">menu languages with a neural voice</text>
+        <text x="0" y="0" font-size="26" class="metric">~0.8 s</text>
+        <text x="0" y="18" font-size="10.5" class="label">median reply, 76% come under 1 s</text>
         <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
-        <rect x="0" y="30" width="184" height="8" rx="4" fill="url(#barB)"/>
+        <rect x="0" y="30" width="175" height="8" rx="4" fill="url(#barB)"/>
       </g>
       <g class="mono" transform="translate(290,86)">
-        <text x="0" y="0" font-size="26" class="metric">Streaming</text>
-        <text x="0" y="18" font-size="10.5" class="label">Deepgram Flux TTS, Edge function</text>
+        <text x="0" y="0" font-size="26" class="metric">EN + Hindi</text>
+        <text x="0" y="18" font-size="10.5" class="label">follows the guest's language</text>
       </g>
       <g class="mono" transform="translate(28,166)">
-        <text x="0" y="0" font-size="13.5" class="metric">Booking and complaint flows, spoken replies</text>
-        <text x="0" y="16" font-size="10.5" class="label">API key stays on the server</text>
+        <text x="0" y="0" font-size="13.5" class="metric">Deepgram Flux + Gemini 3.5 + Cartesia Sonic 3.6</text>
+        <text x="0" y="16" font-size="10.5" class="label">handles interruptions, reads bookings back, live on Vercel</text>
       </g>
       <g class="mono" transform="translate(28,200)">
         <text x="0" y="0" font-size="10.5" class="label">github.com/gbabhi125-svg/hotel-receptionist-voice-agent</text>
