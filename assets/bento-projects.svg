@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="1200" height="744" viewBox="0 0 1200 744" xmlns="http://www.w3.org/2000/svg">
-  <title>AASE, TelemaStream, ZeroL7, and AgroSentinel India with AgriVein, TaskForge and Hotel Receptionist Voice Agent, verified project results</title>
+  <title>AASE, TelemaStream, ZeroL7, and AgroSentinel India with AgriVein, TaskForge and Sini, Hotel Receptionist Voice Agent, verified project results</title>
   <defs>
     <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070A12"/>
@@ -191,21 +191,19 @@
       <rect width="536" height="216" rx="18" fill="url(#cardFill)" stroke="#223049"/>
       <g class="mono" transform="translate(28,34)">
         <circle cx="6" cy="-5" r="5" fill="#2E8BFF" class="dot" filter="url(#glow3)"/>
-        <text x="20" y="0" font-size="17" class="title">Hotel Receptionist Voice Agent</text>
-        <text x="0" y="24" font-size="11.5" class="label">hands-free calls to a hotel front desk, Indian voice</text>
+        <text x="20" y="0" font-size="17" class="title">Sini, Hotel Receptionist Voice Agent</text>
+        <text x="0" y="24" font-size="11.5" class="label">answers hands-free calls in an Indian voice</text>
       </g>
       <g class="mono" transform="translate(28,86)">
-        <text x="0" y="0" font-size="26" class="metric">~0.8 s</text>
-        <text x="0" y="18" font-size="10.5" class="label">median reply, 76% come under 1 s</text>
-        <rect x="0" y="30" width="230" height="8" rx="4" fill="#1A2436"/>
-        <rect x="0" y="30" width="175" height="8" rx="4" fill="url(#barB)"/>
+        <text x="0" y="0" font-size="26" class="metric">~1.1 s</text>
+        <text x="0" y="18" font-size="10.5" class="label">median reply in quiet test calls</text>
       </g>
       <g class="mono" transform="translate(290,86)">
         <text x="0" y="0" font-size="26" class="metric">EN + Hindi</text>
-        <text x="0" y="18" font-size="10.5" class="label">follows the guest's language</text>
+        <text x="0" y="18" font-size="10.5" class="label">fast Hindi, noisy rooms too</text>
       </g>
       <g class="mono" transform="translate(28,166)">
-        <text x="0" y="0" font-size="13.5" class="metric">Deepgram Flux + Gemini 3.5 + Cartesia Sonic 3.6</text>
+        <text x="0" y="0" font-size="13.5" class="metric">Deepgram Nova-3 + Gemini 3.5 + Cartesia Sonic 3.6</text>
         <text x="0" y="16" font-size="10.5" class="label">handles interruptions, reads bookings back, live on Vercel</text>
       </g>
       <g class="mono" transform="translate(28,200)">
