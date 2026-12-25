@@ -46,7 +46,7 @@
 | **AgriVein** — NASA-data groundwater & borewell scanner | [→ Repo](https://github.com/gbabhi125-svg/AgriVein) | [→ Live](https://agrivein.vercel.app) |
 | **X-UBA** — Insider-threat / UEBA detection (MCA major project) | [→ Repo](https://github.com/gbabhi125-svg/x-uba) | [→ Demo](https://vigilance-ai-theta.vercel.app) |
 | **TaskForge** — Automated RLVR task-curation pipeline | [→ Repo](https://github.com/gbabhi125-svg/task-forge) | [→ Live](https://task-forge-gbabhi125-svgs-projects.vercel.app) |
-| **Sini, Hotel Receptionist Voice Agent** — Real-time voice front desk in English and Hindi (Deepgram Nova-3, Gemini 3.5 Flash-Lite, Cartesia Sonic 3.6) | [→ Repo](https://github.com/gbabhi125-svg/hotel-receptionist-voice-agent) | [→ Live](https://hotel-receptionist-voice-agent.vercel.app) |
+| **Sini, Hotel Receptionist Voice Agent** — Real-time voice front desk in English and Hindi, on the web and a real phone line (Deepgram Nova-3, Gemini 3.5 Flash-Lite, Cartesia Sonic 3.6) | [→ Repo](https://github.com/gbabhi125-svg/hotel-receptionist-voice-agent) | [→ Live](https://hotel-receptionist-voice-agent.vercel.app) |
 
 Every number on the card above is pulled straight from that project's own README and its own methodology section, not asserted here for the first time. Where a result has a caveat (a controlled benchmark versus a real-world one, a single environment's network limits), the repo says so. That honesty is part of the standard, not a weakness in it.
 
