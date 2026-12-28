@@ -9,6 +9,7 @@
 
 <br/>
 
+![5,000/5,000](https://img.shields.io/badge/StreamSplice-5%2C000%2F5%2C000_Answers_Survive-FFB23E?style=flat-square&labelColor=0A0F1C)
 ![70/70](https://img.shields.io/badge/AASE-70%2F70_Trace_Diagnosis-38E1FF?style=flat-square&labelColor=0A0F1C)
 ![72k](https://img.shields.io/badge/TelemaStream-72k_events_%2F_8s-2EFFB0?style=flat-square&labelColor=0A0F1C)
 ![3ms](https://img.shields.io/badge/ZeroL7-%3C3ms_WAF_Inspection-FFB23E?style=flat-square&labelColor=0A0F1C)
@@ -34,11 +35,12 @@
 ## Featured Work
 
 <div align="center">
-<img src="assets/bento-projects.svg" alt="AASE, TelemaStream, ZeroL7, AgroSentinel India, AgriVein, TaskForge and Sini, Hotel Receptionist Voice Agent — verified results" width="100%"/>
+<img src="assets/bento-projects.svg" alt="StreamSplice, AASE, TelemaStream, ZeroL7, AgroSentinel India, AgriVein, TaskForge and Sini, Hotel Receptionist Voice Agent — verified results" width="100%"/>
 </div>
 
 | Project | Code | Live |
 |---|---|---|
+| **StreamSplice**, an LLM gateway in Go that finishes an answer when the model writing it dies. Pull the plug on a real Groq or Gemini model in the 3D switchboard and watch the next one finish its sentence | [→ Repo](https://github.com/gbabhi125-svg/streamsplice) | [→ Live](https://streamsplice.vercel.app) |
 | **AASE** — Agent Autopsy & Self-Evolution Engine | [→ Repo](https://github.com/gbabhi125-svg/aase) | — |
 | **TelemaStream** — IoT telemetry pipeline (Go, Redpanda, TimescaleDB, MinIO) | [→ Repo](https://github.com/gbabhi125-svg/Project-TelemaStream) | [→ Dashboard](https://telemastream-dashboard.vercel.app) |
 | **ZeroL7** — L7 reverse proxy & WAF, written in Go | [→ Repo](https://github.com/gbabhi125-svg/ZeroL7) | — |
