@@ -1,94 +1,61 @@
-<div align="center">
+<a href="https://gbabhilash-portfolio.vercel.app"><img src="assets/hello.webp" alt="Hi, I'm G B Abhilash, AI systems and full-stack engineer. A red robot looks around under the name." width="100%"></a>
 
-<img src="assets/hero-observatory.svg" alt="G B Abhilash — AI Systems & Full-Stack Engineer" width="100%"/>
+I build systems that catch failures before they reach a user, then fix themselves. Final-year MCA at PES University, Bengaluru. Open to backend, AI/ML and systems engineering roles, remote or in Bengaluru, and available immediately.
 
-<a href="https://gbabhilash-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2EA3F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://linkedin.com/in/gb-abhilash-0a8477299"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:gbabhi125@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://doi.org/10.1016/j.mex.2025.103333"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.mex.2025.103333-7C5CFF?style=for-the-badge"/></a>
+<a href="https://gbabhilash-portfolio.vercel.app"><img src="assets/pill-portfolio.webp" alt="Portfolio" height="42"></a>
+<a href="https://gbabhilash-portfolio.vercel.app/assets/resumes/GB_Abhilash_Resume_AI_FullStack.pdf"><img src="assets/pill-resume.webp" alt="Resume" height="42"></a>
+<a href="https://linkedin.com/in/gb-abhilash-0a8477299"><img src="assets/pill-linkedin.webp" alt="LinkedIn" height="42"></a>
+<a href="mailto:gbabhi125@gmail.com"><img src="assets/pill-email.webp" alt="Email me" height="42"></a>
+<a href="https://doi.org/10.1016/j.mex.2025.103333"><img src="assets/pill-paper.webp" alt="Research paper" height="42"></a>
 
-<br/>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-work-dark.webp"><img src="assets/head-work-light.webp" alt="Work" height="55"></picture></h2>
 
-![5,000/5,000](https://img.shields.io/badge/StreamSplice-5%2C000%2F5%2C000_Answers_Survive-FFB23E?style=flat-square&labelColor=0A0F1C)
-![70/70](https://img.shields.io/badge/AASE-70%2F70_Trace_Diagnosis-38E1FF?style=flat-square&labelColor=0A0F1C)
-![72k](https://img.shields.io/badge/TelemaStream-72k_events_%2F_8s-2EFFB0?style=flat-square&labelColor=0A0F1C)
-![3ms](https://img.shields.io/badge/ZeroL7-%3C3ms_WAF_Inspection-FFB23E?style=flat-square&labelColor=0A0F1C)
-![R2](https://img.shields.io/badge/AgroSentinel-0.9743_R²_Yield_Model-7CFF8C?style=flat-square&labelColor=0A0F1C)
-![28 tests](https://img.shields.io/badge/TaskForge-28_Tests_Passing-4FE9FF?style=flat-square&labelColor=0A0F1C)
-![1.1s](https://img.shields.io/badge/Voice_Agent-~1.1s_Median_Reply-2E8BFF?style=flat-square&labelColor=0A0F1C)
-![Published](https://img.shields.io/badge/MethodsX-Peer_Reviewed_Paper-7C5CFF?style=flat-square&labelColor=0A0F1C)
+**Ten problems. I built a machine for each.** Tap one to open it.
 
-</div>
+<p align="center">
+<a href="https://github.com/gbabhi125-svg/aase"><img src="assets/work/aase.webp" alt="1. AASE. An operating theatre of four small robots working on a fifth." width="49%"></a>
+<a href="https://getunknot.vercel.app"><img src="assets/work/unknot.webp" alt="2. Unknot. A red tape deck with a knotted rope between its reels and scissors ready to cut it." width="49%"></a>
+<a href="https://streamsplice.vercel.app"><img src="assets/work/streamsplice.webp" alt="3. StreamSplice. A yellow switchboard with one plug pulled out." width="49%"></a>
+<a href="https://telemastream-dashboard.vercel.app"><img src="assets/work/telemastream.webp" alt="4. TelemaStream. A blue machine sorting marbles into two tanks." width="49%"></a>
+<a href="https://github.com/gbabhi125-svg/ZeroL7"><img src="assets/work/zerol7.webp" alt="5. ZeroL7. A white baggage scanner throwing out a red parcel." width="49%"></a>
+<a href="https://agro-sentinel-india.vercel.app"><img src="assets/work/agrosentinel.webp" alt="6. AgroSentinel. A green tray of young plants with four gauges." width="49%"></a>
+<a href="https://agrivein.vercel.app"><img src="assets/work/agrivein.webp" alt="7. AgriVein. A cut block of earth with a drill reaching groundwater." width="49%"></a>
+<a href="https://vigilance-ai-theta.vercel.app"><img src="assets/work/xuba.webp" alt="8. X-UBA. A violet console with a risk gauge in the red." width="49%"></a>
+<a href="https://hotel-receptionist-voice-agent.vercel.app"><img src="assets/work/sini.webp" alt="9. Sini. A pink telephone on a hotel desk." width="49%"></a>
+<a href="https://task-forge-gbabhi125-svgs-projects.vercel.app"><img src="assets/work/taskforge.webp" alt="10. TaskForge. An orange press stamping ticks on cubes." width="49%"></a>
+</p>
 
-<br/>
+1. **AASE, Agent Autopsy and Self-Evolution Engine.** Finds out why an AI agent failed, then rewrites the agent's own instructions so that it doesn't happen again. 70/70 diagnosed on a controlled benchmark, tested on 184 real traces, and recovery on unseen tasks went from 33% to 100%. [Code](https://github.com/gbabhi125-svg/aase)
+2. **Unknot, a record and replay debugger for AI agents.** Shows every step a run took, lets you change one, and runs it again from there, with no code changes. Try it with `uvx unknot demo`. [Live](https://getunknot.vercel.app), [code](https://github.com/gbabhi125-svg/unknot), [PyPI](https://pypi.org/project/unknot/)
+3. **StreamSplice, an LLM gateway in Go.** Finishes the answer when the model writing it dies. 5,000 of 5,000 answers survived simulated outages, against 771 without it. [Live](https://streamsplice.vercel.app), [code](https://github.com/gbabhi125-svg/streamsplice)
+4. **TelemaStream, an IoT telemetry pipeline in Go.** Took in 72,000 readings in 8 seconds and dropped the excess on purpose, with memory staying flat. Redpanda, TimescaleDB, MinIO. [Live](https://telemastream-dashboard.vercel.app), [code](https://github.com/gbabhi125-svg/Project-TelemaStream)
+5. **ZeroL7, a layer 7 reverse proxy and firewall in Go.** A hand-written HTTP/1.1 parser and an inspection budget under 3 ms per request. [Code](https://github.com/gbabhi125-svg/ZeroL7)
+6. **AgroSentinel India, a crop-risk platform.** Four trained models on 236,449 records, 105 crops and 33 states, in six Indian languages. Yield model at 0.9743 R². [Live](https://agro-sentinel-india.vercel.app), [code](https://github.com/gbabhi125-svg/agro-sentinel-india)
+7. **AgriVein, a groundwater and borewell scanner.** Drop a pin and get the chance that a borewell succeeds there, from free satellite and weather data. [Live](https://agrivein.vercel.app), [code](https://github.com/gbabhi125-svg/AgriVein)
+8. **X-UBA, insider-threat detection.** My MCA major project. Fuses four risk signals and explains every decision with SHAP. F1 of 0.882 on a synthetic dataset of 10,000 identities. [Demo](https://vigilance-ai-theta.vercel.app), [code](https://github.com/gbabhi125-svg/x-uba)
+9. **Sini, a hotel receptionist that answers by voice.** English and Hindi, on the web and on a real Indian phone number, with a median reply of about 1.1 seconds in quiet test calls. [Live](https://hotel-receptionist-voice-agent.vercel.app), [code](https://github.com/gbabhi125-svg/hotel-receptionist-voice-agent)
+10. **TaskForge, a curation pipeline for coding tasks.** Checks that the reference solution works, lets a target model try, and keeps only what the model fails. 28 tests. [Live](https://task-forge-gbabhi125-svgs-projects.vercel.app), [code](https://github.com/gbabhi125-svg/task-forge)
 
----
+The numbers come from each project's own repository, where the test setup and its limits are written down.
 
-## How the flagship systems connect
+Also building [Reach](https://github.com/gbabhi125-svg/Reach), a waste-collection marketplace connecting generators, kabadiwalas and recyclers.
 
-<div align="center">
-<img src="assets/architecture-engine.svg" alt="AASE self-repair loop and TelemaStream + ZeroL7 edge pipeline" width="100%"/>
-</div>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark.webp"><img src="assets/head-skills-light.webp" alt="Skills" height="55"></picture></h2>
 
----
+- **Languages:** Go, Python, TypeScript, JavaScript, Java, SQL, HTML/CSS
+- **Backend and systems:** FastAPI, Flask, Node.js, REST APIs, Microservices, WebSockets, PostgreSQL, TimescaleDB, MongoDB
+- **AI and ML:** scikit-learn, XGBoost, TensorFlow, Pandas, NumPy, SHAP, LangChain, ChromaDB, Groq and Gemini APIs, voice agents (Deepgram, Cartesia)
+- **Frontend:** React.js, Next.js, D3.js, Chart.js, React-Leaflet
+- **Infrastructure:** Docker, Terraform, Redpanda (Kafka API), MinIO (S3), Prometheus, OpenTelemetry, CI/CD, Git, Linux, Vercel, Render
 
-## Featured Work
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-research-dark.webp"><img src="assets/head-research-light.webp" alt="Research" height="55"></picture></h2>
 
-<div align="center">
-<img src="assets/bento-projects.svg" alt="StreamSplice, AASE, TelemaStream, ZeroL7, AgroSentinel India, AgriVein, TaskForge and Sini, Hotel Receptionist Voice Agent — verified results" width="100%"/>
-</div>
+**[Parkinson's Disease Detection using InceptionV3](https://doi.org/10.1016/j.mex.2025.103333)**, MethodsX, Elsevier, volume 14, 2025. Peer-reviewed and PubMed-indexed. I am one of five co-authors, and owned the CNN architecture, the training pipeline and the results analysis.
 
-| Project | Code | Live |
-|---|---|---|
-| **StreamSplice**, an LLM gateway in Go that finishes an answer when the model writing it dies. Pull the plug on a real Groq or Gemini model in the 3D switchboard and watch the next one finish its sentence | [→ Repo](https://github.com/gbabhi125-svg/streamsplice) | [→ Live](https://streamsplice.vercel.app) |
-| **AASE** — Agent Autopsy & Self-Evolution Engine | [→ Repo](https://github.com/gbabhi125-svg/aase) | — |
-| **TelemaStream** — IoT telemetry pipeline (Go, Redpanda, TimescaleDB, MinIO) | [→ Repo](https://github.com/gbabhi125-svg/Project-TelemaStream) | [→ Dashboard](https://telemastream-dashboard.vercel.app) |
-| **ZeroL7** — L7 reverse proxy & WAF, written in Go | [→ Repo](https://github.com/gbabhi125-svg/ZeroL7) | — |
-| **AgroSentinel India** — ML crop-risk platform for Indian farmers | [→ Repo](https://github.com/gbabhi125-svg/agro-sentinel-india) | [→ Live](https://agro-sentinel-india.vercel.app) |
-| **AgriVein** — NASA-data groundwater & borewell scanner | [→ Repo](https://github.com/gbabhi125-svg/AgriVein) | [→ Live](https://agrivein.vercel.app) |
-| **X-UBA** — Insider-threat / UEBA detection (MCA major project) | [→ Repo](https://github.com/gbabhi125-svg/x-uba) | [→ Demo](https://vigilance-ai-theta.vercel.app) |
-| **TaskForge** — Automated RLVR task-curation pipeline | [→ Repo](https://github.com/gbabhi125-svg/task-forge) | [→ Live](https://task-forge-gbabhi125-svgs-projects.vercel.app) |
-| **Sini, Hotel Receptionist Voice Agent** — Real-time voice front desk in English and Hindi, on the web and a real phone line (Deepgram Nova-3, Gemini 3.5 Flash-Lite, Cartesia Sonic 3.6) | [→ Repo](https://github.com/gbabhi125-svg/hotel-receptionist-voice-agent) | [→ Live](https://hotel-receptionist-voice-agent.vercel.app) |
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-hello-dark.webp"><img src="assets/head-hello-light.webp" alt="Say hello" height="66"></picture></h2>
 
-Every number on the card above is pulled straight from that project's own README and its own methodology section, not asserted here for the first time. Where a result has a caveat (a controlled benchmark versus a real-world one, a single environment's network limits), the repo says so. That honesty is part of the standard, not a weakness in it.
+<img src="assets/robot-wave.webp" alt="The red robot waves and holds a letter" width="170" align="right">
 
-**Also building:** [Reach](https://github.com/gbabhi125-svg/Reach) — a waste-collection marketplace connecting generators, kabadiwalas, and recyclers.
+Write to **[gbabhi125@gmail.com](mailto:gbabhi125@gmail.com)** or find me on [LinkedIn](https://linkedin.com/in/gb-abhilash-0a8477299).
 
----
-
-## Published Research & Core Stack
-
-<div align="center">
-<img src="assets/research-and-stack.svg" alt="Published MethodsX / Elsevier paper and core technology stack" width="100%"/>
-</div>
-
----
-
-## GitHub Activity
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=gbabhi125-svg&theme=tokyonight&no-frame=true&row=1&column=6" />
-</div>
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gbabhi125-svg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbabhi125-svg&layout=compact&theme=tokyonight&hide_border=true"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gbabhi125-svg&theme=tokyonight&hide_border=true" alt="streak stats"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gbabhi125-svg&theme=tokyo-night&hide_border=true" width="95%"/>
-</div>
-
----
-
-<div align="center">
-
-*Final-year MCA student, PES University, Bengaluru. Open to backend, AI/ML, and systems engineering roles — remote or Bengaluru, available immediately.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=100&section=footer" width="100%"/>
-
-</div>
+Resumes: [AI and full-stack](https://gbabhilash-portfolio.vercel.app/assets/resumes/GB_Abhilash_Resume_AI_FullStack.pdf), [backend](https://gbabhilash-portfolio.vercel.app/assets/resumes/GB_Abhilash_Resume_Backend.pdf), [full-stack](https://gbabhilash-portfolio.vercel.app/assets/resumes/GB_Abhilash_Resume_FullStack.pdf), [data science](https://gbabhilash-portfolio.vercel.app/assets/resumes/GB_Abhilash_Resume_DataScientist.pdf).
