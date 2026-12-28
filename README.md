@@ -50,7 +50,7 @@ The numbers come from each project's own repository, where the test setup and it
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="graph/stat-dark.svg"><img src="graph/stat-light.svg" alt="Contributions in the last year, commits, repositories, and the share of each language in the code of these ten projects" width="100%" align="top"></picture>
 
-<sub>Drawn from GitHub every day by [a script in this repository](tools/graph.py). It counts only the code I wrote, without libraries, notebooks or HTML.</sub>
+<sub>Drawn from GitHub every day by [a script in this repository](tools/graph.py). It counts source files only, without libraries, notebooks or HTML.</sub>
 
 ## `.gitconfig`
 
