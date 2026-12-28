@@ -1,4 +1,4 @@
-<img src="assets/name.webp" alt="ABHILASH spelled in raised green bricks on a 3D contribution graph. Two small robots are building it." width="100%">
+<img src="assets/name.webp" alt="ABHILASH in raised green bricks on a 3D contribution graph. Two small robots stand behind it." width="100%">
 
 ```diff
 @@ G B Abhilash, AI and full-stack @@
