@@ -1,0 +1,241 @@
+{
+ "contributions": 180,
+ "repositories": 15,
+ "projects": {
+  "aase": {
+   "commits": 12,
+   "hash": "ce8c2ea",
+   "message": "Use repo-relative paths and match env example to the configured provider",
+   "date": "2026-12-22",
+   "languages": [
+    [
+     "Python",
+     "#3572A5",
+     634943
+    ],
+    [
+     "HTML",
+     "#e34c26",
+     65195
+    ]
+   ]
+  },
+  "unknot": {
+   "commits": 9,
+   "hash": "e2c81bb",
+   "message": "Release 0.2.0",
+   "date": "2026-12-28",
+   "languages": [
+    [
+     "HTML",
+     "#e34c26",
+     438871
+    ],
+    [
+     "Python",
+     "#3572A5",
+     130770
+    ],
+    [
+     "TypeScript",
+     "#3178c6",
+     88358
+    ],
+    [
+     "CSS",
+     "#663399",
+     10113
+    ],
+    [
+     "JavaScript",
+     "#f1e05a",
+     792
+    ]
+   ]
+  },
+  "streamsplice": {
+   "commits": 16,
+   "hash": "c970cd2",
+   "message": "Correct the visitor limit in the README",
+   "date": "2026-12-28",
+   "languages": [
+    [
+     "Go",
+     "#00ADD8",
+     126872
+    ],
+    [
+     "JavaScript",
+     "#f1e05a",
+     85389
+    ],
+    [
+     "CSS",
+     "#663399",
+     14990
+    ],
+    [
+     "HTML",
+     "#e34c26",
+     11393
+    ]
+   ]
+  },
+  "telemastream": {
+   "commits": 3,
+   "hash": "402e61c",
+   "message": "Add live demo link to README",
+   "date": "2026-10-22",
+   "languages": [
+    [
+     "Go",
+     "#00ADD8",
+     31421
+    ],
+    [
+     "TypeScript",
+     "#3178c6",
+     22386
+    ],
+    [
+     "SQL",
+     "#e38c00",
+     1432
+    ],
+    [
+     "CSS",
+     "#663399",
+     463
+    ],
+    [
+     "JavaScript",
+     "#f1e05a",
+     201
+    ]
+   ]
+  },
+  "zerol7": {
+   "commits": 1,
+   "hash": "6377c7f",
+   "message": "Build ZeroL7: custom L7 reverse proxy + WAF with deployment stack",
+   "date": "2026-10-28",
+   "languages": [
+    [
+     "Go",
+     "#00ADD8",
+     53977
+    ],
+    [
+     "HCL",
+     "#844FBA",
+     8847
+    ],
+    [
+     "JavaScript",
+     "#f1e05a",
+     2416
+    ]
+   ]
+  },
+  "agrosentinel": {
+   "commits": 32,
+   "hash": "d8d367a",
+   "message": "Fix stray merge conflict markers left in README",
+   "date": "2026-12-21",
+   "languages": [
+    [
+     "JavaScript",
+     "#f1e05a",
+     95537
+    ],
+    [
+     "Python",
+     "#3572A5",
+     95488
+    ],
+    [
+     "HTML",
+     "#e34c26",
+     1826
+    ],
+    [
+     "CSS",
+     "#663399",
+     930
+    ]
+   ]
+  },
+  "agrivein": {
+   "commits": 3,
+   "hash": "30ac840",
+   "message": "Fix soil moisture reading using stale fill-value data",
+   "date": "2026-10-28",
+   "languages": [
+    [
+     "TypeScript",
+     "#3178c6",
+     31984
+    ],
+    [
+     "CSS",
+     "#663399",
+     488
+    ],
+    [
+     "JavaScript",
+     "#f1e05a",
+     465
+    ]
+   ]
+  },
+  "x-uba": {
+   "commits": 1,
+   "hash": "a74f721",
+   "message": "X-UBA MCA major project",
+   "date": "2026-09-28",
+   "languages": [
+    [
+     "Python",
+     "#3572A5",
+     45355
+    ]
+   ]
+  },
+  "sini": {
+   "commits": 69,
+   "hash": "146d8ee",
+   "message": "Sini answers a real phone line",
+   "date": "2026-12-25",
+   "languages": [
+    [
+     "HTML",
+     "#e34c26",
+     141321
+    ],
+    [
+     "JavaScript",
+     "#f1e05a",
+     52508
+    ]
+   ]
+  },
+  "taskforge": {
+   "commits": 7,
+   "hash": "27b3636",
+   "message": "Update README test and provider counts",
+   "date": "2026-12-22",
+   "languages": [
+    [
+     "Python",
+     "#3572A5",
+     84821
+    ],
+    [
+     "HTML",
+     "#e34c26",
+     39429
+    ]
+   ]
+  }
+ }
+}

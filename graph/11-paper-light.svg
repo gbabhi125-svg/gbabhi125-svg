@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 158" width="760" height="158" role="img" aria-label="Tag paper-2025: Parkinson&#x27;s detection paper, published in MethodsX by Elsevier"><title>Tag paper-2025: Parkinson&#x27;s detection paper, published in MethodsX by Elsevier</title><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Roboto,Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Roboto Mono","Liberation Mono",monospace}
+.go{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.ring{animation:r 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.go{animation:g 4.2s linear infinite}
+}
+@keyframes r{0%{transform:scale(.6);opacity:.9}70%,100%{transform:scale(2.3);opacity:0}}
+@keyframes g{0%{offset-distance:0%;opacity:0}8%,80%{opacity:1}90%,100%{offset-distance:100%;opacity:0}}
+</style><path d="M30 -2V160" stroke="#8c959f" stroke-width="5" fill="none"/><path d="M30 28l15 15l-15 15l-15 -15z" fill="#0969da" stroke="#ffffff" stroke-width="3"/><rect x="68" y="22" width="239" height="40" rx="20.0" fill="#0969da"/><text class="m" x="187.5" y="47.5" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle" textLength="209" lengthAdjust="spacingAndGlyphs">tag: paper-2025</text><text x="68" y="98" font-size="24.5" font-weight="600" fill="#1f2328">Parkinson’s detection paper, published by Elsevier</text><text x="68" y="128" font-size="22" fill="#59636e">MethodsX, peer-reviewed, on PubMed. Tap to read it.</text></svg>
