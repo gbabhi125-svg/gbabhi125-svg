@@ -77,8 +77,6 @@ The numbers come from each project's own repository, where the test setup and it
 
 ## `git remote -v`
 
-<img src="assets/robot-wave.webp" alt="The red robot waves and holds a letter" width="120" align="right">
-
 | Remote | |
 | :-- | :-- |
 | `origin` | [gbabhi125@gmail.com](mailto:gbabhi125@gmail.com) |
