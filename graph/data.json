@@ -1,6 +1,6 @@
 {
- "contributions": 181,
- "repositories": 15,
+ "contributions": 227,
+ "repositories": 16,
  "projects": {
   "aase": {
    "commits": 12,
@@ -202,20 +202,20 @@
    ]
   },
   "sini": {
-   "commits": 69,
-   "hash": "146d8ee",
-   "message": "Sini answers a real phone line",
-   "date": "2026-12-25",
+   "commits": 103,
+   "hash": "2a2f5ad",
+   "message": "Her language rules change in the middle of the call",
+   "date": "2026-12-29",
    "languages": [
     [
      "HTML",
      "#e34c26",
-     141321
+     161667
     ],
     [
      "JavaScript",
      "#f1e05a",
-     52508
+     102605
     ]
    ]
   },
