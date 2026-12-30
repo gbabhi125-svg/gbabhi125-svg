@@ -1,5 +1,5 @@
 {
- "contributions": 227,
+ "contributions": 305,
  "repositories": 16,
  "projects": {
   "aase": {
@@ -202,20 +202,20 @@
    ]
   },
   "sini": {
-   "commits": 103,
-   "hash": "2a2f5ad",
-   "message": "Her language rules change in the middle of the call",
-   "date": "2026-12-29",
+   "commits": 173,
+   "hash": "2690e5e",
+   "message": "Temporary: new names so no old copy is used",
+   "date": "2026-12-30",
    "languages": [
-    [
-     "HTML",
-     "#e34c26",
-     161667
-    ],
     [
      "JavaScript",
      "#f1e05a",
-     102605
+     210624
+    ],
+    [
+     "HTML",
+     "#e34c26",
+     179157
     ]
    ]
   },
