@@ -1,6 +1,6 @@
 {
- "contributions": 305,
- "repositories": 16,
+ "contributions": 338,
+ "repositories": 17,
  "projects": {
   "aase": {
    "commits": 12,
@@ -202,20 +202,20 @@
    ]
   },
   "sini": {
-   "commits": 173,
-   "hash": "2690e5e",
-   "message": "Temporary: new names so no old copy is used",
+   "commits": 182,
+   "hash": "d026402",
+   "message": "Vara cost page; listen to numbers like a person and confirm them in g…",
    "date": "2026-12-30",
    "languages": [
     [
      "JavaScript",
      "#f1e05a",
-     210624
+     215507
     ],
     [
      "HTML",
      "#e34c26",
-     179157
+     171774
     ]
    ]
   },
